@@ -1,0 +1,13 @@
+[project]
+name = "oea-practica3"
+version = "0.1.0"
+description = "Práctica 3 de Optimización Exacta y Aproximada (UPM)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "nnfs>=0.5.1",
+    "numpy>=2.5.5",
+    "tensorflow>=2.22.0",
+]
